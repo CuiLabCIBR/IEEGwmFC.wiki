@@ -1,9 +1,7 @@
 Welcome to the IEEGwmFC wiki!
 
 # Abstract:
-```
 While functional MRI has been mainly focused on gray matter, recent studies consistently found that BOLD signal can be reliably detected in white matter and functional connectivity (FC) has been organized into distributed networks in white matter. However, it is still unknown whether this white matter FC reflects the underlying electro-physiological synchronization. To address this question, we employed intracranial stereo-electroencephalography (SEEG) and resting-state fMRI from a group of 16 drug-resistance epilepsy patients. We found that BOLD FC was highly correlated with SEEG FC in white matter and this result was consistent across a wide range of frequency bands for every single participant. Finally, by including diffusion spectrum imaging datasets from these participants, we found white matter FCs from both SEEG and fMRI were highly correlated with white matter structural connectivity, suggesting anatomical fiber tracts supports the functional synchronization in white matter. Overall, these results provided novel evidence for electrophysiological and structural basis for the white matter BOLD FC, which could be a potential biomarker for psychiatric and neurology disorders.
-```
 
 # Run the codes according to the order
 
