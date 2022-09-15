@@ -7,13 +7,13 @@ While functional MRI has been mainly focused on gray matter, recent studies cons
 
 ## Step_1st_Data_preprocessing:
 (1)Step_1st_electrode_localization  
-%We used the Brainstorm to localize the position of electrode from pre-operation T1 image and post-operation CT.  
+_We used the Brainstorm to localize the position of electrode from pre-operation T1 image and post-operation CT.  
 (2)Step_2st_SEEG_preprocessing  
-%We used the fieldtrip toolbox to preprocessing the SEEG signals, including bad channel excluding, re-reference, filtering and artifact removing.  
+_We used the fieldtrip toolbox to preprocessing the SEEG signals, including bad channel excluding, re-reference, filtering and artifact removing.  
 (3)Step_3st_fMRI_preprocessing  
-%We used the fMRIpre and XCPD to preprocess the T1 and fMRI data, including intensity correction, tissue segmentation, surface reconstruction, distortion correction, EPI correction, co-registration, slice-time correction, head-motion correction, MNI normalization, 24P-motion regression and filtering.  
+_We used the fMRIpre and XCPD to preprocess the T1 and fMRI data, including intensity correction, tissue segmentation, surface reconstruction, distortion correction, EPI correction, co-registration, slice-time correction, head-motion correction, MNI normalization, 24P-motion regression and filtering.  
 (4)Step_4st_DSI_preprocessing  
-%We used the QSIprep and DSIstudio to preprocess the DSI data and reconstruct the structural connectivity matrix, including MP-PCA denoising, B1 bias correstion, motion correction, GQI deterministic fiber tracking.  
+_We used the QSIprep and DSIstudio to preprocess the DSI data and reconstruct the structural connectivity matrix, including MP-PCA denoising, B1 bias correstion, motion correction, GQI deterministic fiber tracking.  
 
 ## Step_2nd_electrode_reorder.
 
