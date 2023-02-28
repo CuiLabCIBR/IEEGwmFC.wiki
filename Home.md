@@ -1,13 +1,40 @@
 Welcome to the IEEGwmFC wiki!
 
 # Abstract:
-While functional MRI has been mainly focused on gray matter, recent studies consistently found that BOLD signal can be reliably detected in white matter and functional connectivity (FC) has been organized into distributed networks in white matter. Nevertheless, it is still unknown whether this white matter FC reflects the underlying electrophysiological synchronization. To address this question, we employed intracranial stereo-electroencephalography (SEEG) and resting-state fMRI from a group of 16 drug-resistance epilepsy patients. We found that BOLD FC was highly correlated with SEEG FC in white matter, and this result was consistent across a wide range of frequency bands for every single participant. By including diffusion spectrum imaging datasets from these participants, we also found white matter FCs from both SEEG and fMRI were highly correlated with white matter structural connectivity, suggesting anatomical fiber tracts supports the functional synchronization in white matter. These results provided novel evidence for electrophysiological and structural basis for the white matter BOLD FC, which could be a potential biomarker for psychiatric and neurological disorders.
+While functional MRI (fMRI) studies have mainly focused on gray matter, recent studies have consistently found that blood-oxygenation-level-dependent (BOLD) signals can be reliably detected in white matter, and functional connectivity (FC) has been organized into distributed networks in white matter. Nevertheless, it remains unclear whether this white matter FC reflects the underlying electrophysiological synchronization. To address this question, we employed intracranial stereotactic-electroencephalography (SEEG) and resting-state fMRI data from a group of 16 patients with drug-resistant epilepsy. We found that BOLD FC was correlated with SEEG FC in white matter, and this result was consistent across a wide range of frequency bands for each participant. By including diffusion spectrum imaging data, we also found that white matter FC from both SEEG and fMRI were correlated with white matter structural connectivity, suggesting that anatomical fiber tracts underlie the functional synchronization in white matter. These results provide novel evidence for the electrophysiological and structural basis of white matter BOLD FC, which could be a potential biomarker for psychiatric and neurological disorders.
 
 # Run the codes according to the order
 
-## Step_1st_Data_preprocessing:
-(1) Step_1st_electrode_localization  
->We used the Brainstorm to localize the position of electrode from pre-operation T1 image and post-operation CT.  
+## Step 1: preprocessing MRI data
+(1) step_1st_MRIprep_1_fMRIprep.sh
+>We used the fMRIprep to preprocessing the RAW fMRI data with BIDS style.
+
+(2) step_1st_MRIprep_2_xcpd_24p_001020.sh
+>We used the xcpd toolbox to regress the motion from preprocessed fMRI data and then filter the data with 0.01-0.2Hz.
+
+(3) step_1st_MRIprep_3_xcpd_24p_001008.sh
+>We used the xcpd toolbox to regress the motion from preprocessed fMRI data , and then filter the data with 0.01-0.08Hz.
+
+(4) step_1st_MRIprep_4_xcpd_confounds_global_CSF.m &&&& step_1st_MRIprep_4_xcpd_24pglobalCSF_001020.sh
+>We used the xcpd toolbox to regress the motion, CSF time series and global time series from preprocessed fMRI data, and then filter the data with 0.01-0.2Hz.
+
+(5) step_1st_MRIprep_5_resliceT1spacefMRIdata.m
+>We used the  SPM toolbox to reslice the preprocessed fMRI data in Native space.
+
+(6) step_1st_MRIprep_6_dsidata_qsiprep.sh
+>We used the QSIprep toolbox to preprocess the DSI data.
+
+## Step 2: preprocessing SEEG raw data
+(1) step_2nd_SEEGprep_1_excludebadchannel.m
+> We used the FieldTrip toolbox to exclude the bad channels.
+
+(2) step_2nd_SEEGprep_2_detect_artifact.m
+> We used the FieldTrip toolbox to detect the artifact trial in SEEG data.
+
+(3) step_2nd_SEEGprep_3_filtering.m
+> We used the FieldTrip toolbox to filtering the SEEG data with 0.5-300Hz, and used band-stop filtering to attenuate power-line noise. 
+ 
+>We used the Brainstorm to localize the position of electrode from pre-operation T1 image, and post-operation CT.  
 
 (2) Step_2st_SEEG_preprocessing  
 >We used the fieldtrip toolbox to preprocessing the SEEG signals, including bad channel excluding, re-reference, filtering and artifact removing.  
