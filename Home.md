@@ -48,8 +48,29 @@ While functional MRI (fMRI) studies have mainly focused on gray matter, recent s
 >To generate the distance network, we calculated the Euclidean distance between two contacts.
 
 (2) step_3rd_networkConstruct_BOLDFCnetwork_1_extract_ROI_signal.m
+
 (3) step_3rd_networkConstruct_BOLDFCnetwork_2_BOLDFCmatrix.m
+
 (4) step_3rd_networkConstruct_SCnetwork_1_DSIreconstruction.bash
+
 (5) step_3rd_networkConstruct_SCnetwork_2_constructROI_usingbrainstormMRI.m & step_3rd_networkConstruct_SCnetwork_3_convertBrainstorm2qsiprep.m
+
 (6) step_3rd_networkConstruct_SCnetwork_4_fibertracking.bash
+
+## step 4: correlation analysis
+(1) step_4th_correlationAnalysis_1_SEEGFC_BOLDFC_correlation.mlx
+
+(2) step_4th_correlationAnalysis_2_BOLDFC_DSISC_correlation.mlx
+
+(3) step_4th_correlationAnalysis_3_SEEGFC_DSISC_correlation.mlx
+
+## step 5: show results
+(1) step_5th_showResults_Fig1c_SEEGFC_BOLDFC_scatter.R
+
+(2) step_5th_showResults_Fig1d_barplot_correlationvalue.R
+
+(3) step_5th_showResults_Fig2_violinplot_seegFC_boldFC_correlation.R
+
+(4) step_5th_showResults_Fig3b_scatter_BOLDFC_DSISC.R
+
 
