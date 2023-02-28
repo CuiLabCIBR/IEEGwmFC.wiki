@@ -64,10 +64,13 @@ While functional MRI (fMRI) studies have mainly focused on gray matter, recent s
 
 ## step 4: correlation analysis
 (1) step_4th_correlationAnalysis_1_SEEGFC_BOLDFC_correlation.mlx
+> We investigated the correlation between BOLD-FC network and SEEG-FC network while controlling the distance.
 
 (2) step_4th_correlationAnalysis_2_BOLDFC_DSISC_correlation.mlx
+> We investigated the correlation between BOLD-FC network and DSI-SC network while controlling the distance.
 
 (3) step_4th_correlationAnalysis_3_SEEGFC_DSISC_correlation.mlx
+>We investigated the correlation between SEEGFC network and DSI-SC network while controlling the distance.
 
 ## step 5: show results
 (1) step_5th_showResults_Fig1c_SEEGFC_BOLDFC_scatter.R
