@@ -7,16 +7,16 @@ While functional MRI (fMRI) studies have mainly focused on gray matter, recent s
 
 ## Step 1: preprocessing MRI data
 (1) step_1st_MRIprep_1_fMRIprep.sh
->We used the fMRIprep to preprocessing the RAW fMRI data with BIDS style.
+>We used the fMRIprep toolkit to preprocess the Raw fMRI data in BIDS style.
 
 (2) step_1st_MRIprep_2_xcpd_24p_001020.sh
->We used the xcpd toolbox to regress the motion from preprocessed fMRI data and then filter the data with 0.01-0.2Hz.
+>We used the xcpd toolbox to regress motion from preprocessed fMRI data and then filter the data with a frequency range of 0.01-0.2Hz. 
 
 (3) step_1st_MRIprep_3_xcpd_24p_001008.sh
->We used the xcpd toolbox to regress the motion from preprocessed fMRI data , and then filter the data with 0.01-0.08Hz.
+>We used the xcpd toolbox to regress motion from preprocessed fMRI data and then filter the data with a frequency range of 0.01-0.08 Hz. 
 
 (4) step_1st_MRIprep_4_xcpd_confounds_global_CSF.m &&&& step_1st_MRIprep_4_xcpd_24pglobalCSF_001020.sh
->We used the xcpd toolbox to regress the motion, CSF time series and global time series from preprocessed fMRI data, and then filter the data with 0.01-0.2Hz.
+>We used the xcpd toolbox to regress motion, CSF time series, and global time series from preprocessed fMRI data before filtering the data with 0.01-0.2Hz.
 
 (5) step_1st_MRIprep_5_resliceT1spacefMRIdata.m
 >We used the  SPM toolbox to reslice the preprocessed fMRI data in Native space.
