@@ -48,14 +48,19 @@ While functional MRI (fMRI) studies have mainly focused on gray matter, recent s
 >To generate the distance network, we calculated the Euclidean distance between two contacts.
 
 (2) step_3rd_networkConstruct_BOLDFCnetwork_1_extract_ROI_signal.m
+>We extract the ROI signal from preprocessed fMRI data.
 
 (3) step_3rd_networkConstruct_BOLDFCnetwork_2_BOLDFCmatrix.m
-
+>To generate the BOLD FC network, we calculated the Pearson correlatin between two ROI signals as the edge of the netwrok.
+  
 (4) step_3rd_networkConstruct_SCnetwork_1_DSIreconstruction.bash
+>We used the Dsistudio to re-construct DSI data. A generalized q-sampling imaging approach was adopted to generate an orientation distribution function (ODF) map with a diffusion sampling length ratio of 1.25.
 
 (5) step_3rd_networkConstruct_SCnetwork_2_constructROI_usingbrainstormMRI.m & step_3rd_networkConstruct_SCnetwork_3_convertBrainstorm2qsiprep.m
+>We constructed ROI for fibertracing via Brainstorm and SPM.
 
 (6) step_3rd_networkConstruct_SCnetwork_4_fibertracking.bash
+>Based on the ODF, we reconstructed the whole-brain white matter tracts using a quantitative anisotropy (QA) based deterministic fiber tracking algorithm.
 
 ## step 4: correlation analysis
 (1) step_4th_correlationAnalysis_1_SEEGFC_BOLDFC_correlation.mlx
