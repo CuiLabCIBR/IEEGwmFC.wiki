@@ -73,4 +73,23 @@ While functional MRI (fMRI) studies have mainly focused on gray matter, recent s
 
 (4) step_5th_showResults_Fig3b_scatter_BOLDFC_DSISC.R
 
+(5) step_5th_showResults_Fig3c_DSISC_BOLDFC_violinplot.R
+
+(6) step_5th_showResults_Fig3e_DSISC_SEEGFC_scatter.R
+
+(7) step_5th_showResults_Fig3f_violinplot_dsisc_seegfc.R
+
+(8) step_5th_showResults_FigS2_SEEGFCBOLDFCspearman.R
+
+(9) step_5th_showResults_FigS3_SEEGFCdistancespearman.R
+
+(10) step_5th_showResults_FigS4a_BOLDFC_SEEGFC_spearman_nativespace.R & step_5th_showResults_FigS4b_SEEGFC_BOLDFC_filtering001008.R & step_5th_showResults_FigS4c_SEEGFC_BOLDFC_CSFglobalsignal.R
+
+(11) step_5th_showResults_FigS5a_2mmROI.R & step_5th_showResults_FigS5b_4mmROI.R
+
+(13) step_5th_showResults_FigS6a_4swinsow.R & step_5th_showResults_FigS6a_8swindow.R
+
+(14) step_5th_showResults_FigS7_SEEGFC_coherence.R
+
+
 
